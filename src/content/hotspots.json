@@ -1,0 +1,174 @@
+{
+  "hotspots": [
+    {
+      "id": "H01",
+      "partId": "main_gun",
+      "systemId": "S3_ARMAMENT",
+      "anchor": [4.3, 2.25, 0],
+      "focusDistance": 4.2,
+      "labelEn": "Main Gun",
+      "labelZh": "主炮",
+      "questionZh": "为什么现代主战坦克使用大口径滑膛炮？"
+    },
+    {
+      "id": "H02",
+      "partId": "gun_mantlet",
+      "systemId": "S2_TURRET",
+      "anchor": [2.55, 2.4, 0],
+      "focusDistance": 3.2,
+      "labelEn": "Gun Mantlet",
+      "labelZh": "炮盾",
+      "questionZh": "炮塔与主炮怎样形成独立运动系统？"
+    },
+    {
+      "id": "H03",
+      "partId": "commander_sight",
+      "systemId": "S6_VISION",
+      "anchor": [-0.7, 3.02, -0.78],
+      "focusDistance": 2.2,
+      "labelEn": "Commander Sight",
+      "labelZh": "车长周视观瞄",
+      "questionZh": "车长如何观察周围环境？"
+    },
+    {
+      "id": "H04",
+      "partId": "gunner_sight",
+      "systemId": "S6_VISION",
+      "anchor": [0.55, 3.0, 0.72],
+      "focusDistance": 2.2,
+      "labelEn": "Gunner Sight",
+      "labelZh": "炮长主瞄准镜",
+      "questionZh": "炮长为什么需要独立观瞄设备？"
+    },
+    {
+      "id": "H05",
+      "partId": "driver_vision",
+      "systemId": "S6_VISION",
+      "anchor": [3.05, 2.05, 0.85],
+      "focusDistance": 2.4,
+      "labelEn": "Driver Vision",
+      "labelZh": "驾驶员观察",
+      "questionZh": "驾驶员在夜间如何观察？"
+    },
+    {
+      "id": "H06",
+      "partId": "turret_shell",
+      "systemId": "S2_TURRET",
+      "anchor": [0.35, 3.08, 0.35],
+      "focusDistance": 3.8,
+      "highlight": "group_turret",
+      "labelEn": "Turret",
+      "labelZh": "炮塔",
+      "questionZh": "炮塔为什么可以相对车体旋转？"
+    },
+    {
+      "id": "H07",
+      "partId": "engine_volume",
+      "systemId": "S5_POWER",
+      "anchor": [-2.9, 2.1, 0.45],
+      "focusDistance": 3.8,
+      "suggestMode": "xray",
+      "labelEn": "Engine Area",
+      "labelZh": "动力舱",
+      "questionZh": "1,500 PS 级动力在哪里？"
+    },
+    {
+      "id": "H08",
+      "partId": "transmission_volume",
+      "systemId": "S5_POWER",
+      "anchor": [-2.0, 2.0, 0.35],
+      "focusDistance": 3.2,
+      "suggestMode": "xray",
+      "labelEn": "Transmission",
+      "labelZh": "传动装置",
+      "questionZh": "发动机动力怎样传到履带？"
+    },
+    {
+      "id": "H09",
+      "partId": "drive_sprocket_R",
+      "systemId": "S4_MOBILITY",
+      "anchor": [-3.3, 1.15, 1.2],
+      "focusDistance": 3.4,
+      "highlight": "track_group_R",
+      "labelEn": "Drive Sprocket",
+      "labelZh": "主动轮",
+      "questionZh": "哪个轮真正“驱动”履带？"
+    },
+    {
+      "id": "H10",
+      "partId": "track_L",
+      "systemId": "S4_MOBILITY",
+      "anchor": [0.0, 0.85, -1.5],
+      "focusDistance": 4.0,
+      "highlight": "track_group_L",
+      "labelEn": "Track",
+      "labelZh": "履带",
+      "questionZh": "履带为什么适合越野？"
+    },
+    {
+      "id": "H11",
+      "partId": "roadwheels_R",
+      "systemId": "S4_MOBILITY",
+      "anchor": [0.4, 0.9, 1.5],
+      "focusDistance": 4.0,
+      "labelEn": "Road Wheels",
+      "labelZh": "负重轮与悬挂",
+      "questionZh": "为什么坦克过起伏地面仍能保持机动？"
+    },
+    {
+      "id": "H12",
+      "partId": "commander_proxy",
+      "systemId": "S8_CREW",
+      "anchor": [-1.0, 2.95, 0.55],
+      "focusDistance": 2.4,
+      "suggestMode": "crew",
+      "labelEn": "Commander",
+      "labelZh": "车长",
+      "questionZh": "车长负责什么？"
+    },
+    {
+      "id": "H13",
+      "partId": "gunner_proxy",
+      "systemId": "S8_CREW",
+      "anchor": [0.9, 2.85, 0.55],
+      "focusDistance": 2.4,
+      "suggestMode": "crew",
+      "labelEn": "Gunner",
+      "labelZh": "炮长",
+      "questionZh": "炮长负责什么？"
+    },
+    {
+      "id": "H14",
+      "partId": "loader_proxy",
+      "systemId": "S8_CREW",
+      "anchor": [-0.6, 2.85, -0.65],
+      "focusDistance": 2.4,
+      "suggestMode": "crew",
+      "labelEn": "Loader",
+      "labelZh": "装填手",
+      "questionZh": "为什么 Leopard 2 仍保留装填手？"
+    },
+    {
+      "id": "H15",
+      "partId": "driver_proxy",
+      "systemId": "S8_CREW",
+      "anchor": [2.5, 1.95, 0.85],
+      "focusDistance": 2.6,
+      "suggestMode": "crew",
+      "labelEn": "Driver",
+      "labelZh": "驾驶员",
+      "questionZh": "驾驶员的位置为什么与炮塔乘员分开？"
+    },
+    {
+      "id": "H16",
+      "partId": "cooling_volume",
+      "systemId": "S5_POWER",
+      "anchor": [-3.25, 2.2, -0.4],
+      "focusDistance": 3.4,
+      "suggestMode": "xray",
+      "labelEn": "Cooling / APU",
+      "labelZh": "冷却与辅助动力",
+      "questionZh": "主发动机关闭时为什么车辆仍需要供电与冷却？"
+    }
+  ]
+}

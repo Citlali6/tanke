@@ -1,0 +1,21 @@
+{
+  "id": "leopard_2_a7v",
+  "name": "Leopard 2 A7V",
+  "nameZh": "豹 2 A7V",
+  "category": "Main Battle Tank",
+  "categoryZh": "主战坦克",
+  "crew": 4,
+  "crewRoles": ["Commander", "Gunner", "Loader", "Driver"],
+  "crewRolesZh": ["车长", "炮长", "装填手", "驾驶员"],
+  "combatWeightTonnes": 63.9,
+  "enginePowerPS": 1500,
+  "enginePowerKW": 1100,
+  "mainGun": "120 mm L55 A1",
+  "lengthM": 10.97,
+  "widthM": 3.76,
+  "heightM": 3.03,
+  "topSpeedKmh": 68,
+  "driverVision": "SPECTUS",
+  "activeProtectionOnBaseA7V": false,
+  "sourceRefs": ["S1", "S2", "S3", "S4"]
+}

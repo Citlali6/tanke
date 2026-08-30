@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#07090A" />
+    <meta
+      name="description"
+      content="IRON ATLAS — Leopard 2 A7V 3D 交互数字展。在浏览器中观察、理解、拆解一辆现代主战坦克。"
+    />
+    <title>IRON ATLAS — Leopard 2 A7V</title>
+    <style>
+      /* Stage-0 shell: prevent any white flash before JS boots */
+      html,
+      body {
+        margin: 0;
+        background: #07090a;
+      }
+      #boot {
+        position: fixed;
+        inset: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #07090a;
+        z-index: 100;
+      }
+      #boot .wordmark {
+        font-family: 'Barlow Condensed', 'Noto Sans SC', sans-serif;
+        font-weight: 600;
+        letter-spacing: 0.55em;
+        text-indent: 0.55em;
+        color: #edf0ee;
+        opacity: 0.75;
+        font-size: 15px;
+      }
+    </style>
+    <script>
+      // capture import-time errors that fire before app code attaches listeners
+      window.__errs = [];
+      window.__headRan = true;
+      window.addEventListener('error', function (e) { window.__errs.push(String(e.message || (e.target && e.target.src ? 'resource: ' + e.target.src : 'error'))); }, true);
+      window.addEventListener('unhandledrejection', function (e) { window.__errs.push('rejection: ' + String(e.reason)); });
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <div id="boot"><div class="wordmark">IRON ATLAS</div></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

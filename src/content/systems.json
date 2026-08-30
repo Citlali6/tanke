@@ -1,0 +1,94 @@
+{
+  "systems": [
+    {
+      "id": "S1_HULL",
+      "short": "HULL",
+      "nameEn": "Hull Structure",
+      "nameZh": "车体结构",
+      "summaryEn": "The welded steel body that carries every other system.",
+      "summaryZh": "承载全部系统的焊接车体。"
+    },
+    {
+      "id": "S2_TURRET",
+      "short": "TURRET",
+      "nameEn": "Turret",
+      "nameZh": "炮塔",
+      "summaryEn": "An independent rotating fighting compartment.",
+      "summaryZh": "可独立旋转的战斗舱。",
+      "relations": [
+        [[0.2, 1.95, 0], [2.4, 2.3, 0]],
+        [[-0.7, 2.9, -0.78], [0.55, 2.9, 0.72]]
+      ]
+    },
+    {
+      "id": "S3_ARMAMENT",
+      "short": "ARMAMENT",
+      "nameEn": "Armament",
+      "nameZh": "武器系统",
+      "summaryEn": "The 120 mm main gun and its aiming chain.",
+      "summaryZh": "120 mm 主炮及其瞄准链路。",
+      "relations": [
+        [[-0.7, 2.9, -0.78], [0.55, 2.9, 0.72]],
+        [[0.55, 2.9, 0.72], [2.4, 2.28, 0]],
+        [[2.4, 2.28, 0], [5.2, 2.25, 0]]
+      ]
+    },
+    {
+      "id": "S4_MOBILITY",
+      "short": "MOBILITY",
+      "nameEn": "Mobility",
+      "nameZh": "行走 / 悬挂",
+      "summaryEn": "Tracks, wheels and suspension that move 63.9 t.",
+      "summaryZh": "驱动 63.9 吨车体的履带与悬挂。",
+      "relations": [
+        [[-3.3, 0.85, 1.17], [0.4, 0.65, 1.17], [3.3, 0.85, 1.17]]
+      ]
+    },
+    {
+      "id": "S5_POWER",
+      "short": "POWER",
+      "nameEn": "Power",
+      "nameZh": "动力 / 传动",
+      "summaryEn": "Engine, transmission, cooling and auxiliary power.",
+      "summaryZh": "发动机、传动、冷却与辅助供电。",
+      "relations": [
+        [[-2.9, 1.35, 0], [-2.0, 1.1, 0]],
+        [[-2.0, 1.1, 0], [-3.3, 0.85, 1.17]],
+        [[-2.0, 1.1, 0], [-3.3, 0.85, -1.17]]
+      ]
+    },
+    {
+      "id": "S6_VISION",
+      "short": "VISION",
+      "nameEn": "Vision & Sensing",
+      "nameZh": "观瞄 / 感知",
+      "summaryEn": "How the crew sees the world from inside armour.",
+      "summaryZh": "乘员透过装甲感知外部的窗口。",
+      "relations": [
+        [[-0.7, 2.9, -0.78], [0.55, 2.9, 0.72]],
+        [[0.55, 2.9, 0.72], [3.05, 2.0, 0.85]]
+      ]
+    },
+    {
+      "id": "S7_PROTECTION",
+      "short": "PROTECTION",
+      "nameEn": "Protection",
+      "nameZh": "防护 / 生存性",
+      "summaryEn": "Shape, material and layout working as survivability.",
+      "summaryZh": "以形体、材料与布局构成的生存性。"
+    },
+    {
+      "id": "S8_CREW",
+      "short": "CREW",
+      "nameEn": "Crew",
+      "nameZh": "乘员 / 工作空间",
+      "summaryEn": "Four people sharing one complex machine.",
+      "summaryZh": "四人共享一台复杂机器。",
+      "relations": [
+        [[-1.0, 2.35, 0.55], [0.9, 2.3, 0.55]],
+        [[-1.0, 2.35, 0.55], [-0.6, 2.3, -0.65]],
+        [[-1.0, 2.35, 0.55], [2.5, 1.45, 0.85]]
+      ]
+    }
+  ]
+}

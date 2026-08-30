@@ -1,0 +1,60 @@
+{
+  "sources": [
+    {
+      "id": "S1",
+      "organization": "Bundeswehr",
+      "title": "Waffensysteme und Großgerät",
+      "url": "https://www.bundeswehr.de/resource/blob/5031824/ada0a39d7f58913c5c04c81c261d370c/waffensysteme-und-grossgeraet-data.pdf",
+      "type": "official",
+      "verifiedAt": "2026-08-29"
+    },
+    {
+      "id": "S2",
+      "organization": "Bundeswehr",
+      "title": "Kampfpanzer Leopard — Versionen",
+      "url": "https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/kampfpanzer-leopard-versionen-bundeswehr",
+      "type": "official",
+      "verifiedAt": "2026-08-29"
+    },
+    {
+      "id": "S3",
+      "organization": "Bundeswehr",
+      "title": "Der Kampfpanzer Leopard 2",
+      "url": "https://www.bundeswehr.de/de/ausruestung-technik-bundeswehr/landsysteme-bundeswehr/leopard-2",
+      "type": "official",
+      "verifiedAt": "2026-08-29"
+    },
+    {
+      "id": "S4",
+      "organization": "KNDS",
+      "title": "LEOPARD 2 A7",
+      "url": "https://knds.com/en/products/systems/leopard/leopard-2-a7",
+      "type": "manufacturer",
+      "verifiedAt": "2026-08-29"
+    },
+    {
+      "id": "S5",
+      "organization": "Bundeswehr",
+      "title": "Leopard 2 A7A1 / Trophy",
+      "url": "https://www.bundeswehr.de/de/meldungen/leopard-2-unsichtbares-schutzschild-5853144",
+      "type": "official",
+      "verifiedAt": "2026-08-29"
+    },
+    {
+      "id": "S6",
+      "organization": "Poly Haven",
+      "title": "CC0 HDRIs and materials",
+      "url": "https://polyhaven.com/",
+      "type": "asset-library",
+      "verifiedAt": "2026-08-29"
+    },
+    {
+      "id": "S7",
+      "organization": "Wikimedia Commons",
+      "title": "Exterior reference imagery (per-file license)",
+      "url": "https://commons.wikimedia.org/",
+      "type": "reference",
+      "verifiedAt": "2026-08-29"
+    }
+  ]
+}

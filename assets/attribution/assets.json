@@ -1,0 +1,59 @@
+{
+  "assets": [
+    {
+      "assetName": "Leopard 2 A6 (hero GLB)",
+      "author": "buh (https://sketchfab.com/buh-late)",
+      "sourceUrl": "https://sketchfab.com/3d-models/leopard-2-a6-7cb23d5322df4b409a880de635826067",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "modificationAllowed": true,
+      "attributionRequired": true,
+      "commercialUseAllowed": true,
+      "localCopyPath": "public/models/leopard2a6_buh_v1.glb",
+      "attributionText": "This work is based on \"Leopard 2 A6\" (https://sketchfab.com/3d-models/leopard-2-a6-7cb23d5322df4b409a880de635826067) by buh (https://sketchfab.com/buh-late) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/).",
+      "obtainedVia": "Kevin-Liu-01/Claude-of-Tanks public GitHub mirror, commit 616b493 (2026-08-29), attribution table verified against Sketchfab record",
+      "notes": "M1 hero exterior asset. Native nodes body/turret/gun/track*/wheel* mapped to PRD partIds in src/content/model.json. Variant note: model is a Leopard 2 A6 — same L55-family gun and wedge turret as the A7V; A7V-specific details (SPECTUS housing, stowage layout, smoke launcher arrangement) pending refinement or replacement model."
+    },
+    {
+      "assetName": "Leopard 2 A6 (procedural blockout)",
+      "author": "IRON ATLAS project (generated in-repo)",
+      "sourceUrl": "local — src/tank/procedural/LeopardBlockout.ts",
+      "license": "Project original",
+      "modificationAllowed": true,
+      "attributionRequired": false,
+      "commercialUseAllowed": true,
+      "localCopyPath": "src/tank/procedural/LeopardBlockout.ts",
+      "notes": "M0 fallback asset (?model=blockout). Geometry built from Three.js primitives following public-dimension silhouettes (PRD §2.2)."
+    },
+    {
+      "assetName": "Barlow Condensed (500/600)",
+      "author": "Paul Renner / Steve Matteson — Google Fonts",
+      "sourceUrl": "https://fonts.google.com/specimen/Barlow+Condensed",
+      "license": "SIL Open Font License 1.1",
+      "modificationAllowed": true,
+      "attributionRequired": false,
+      "commercialUseAllowed": true,
+      "localCopyPath": "node_modules/@fontsource/barlow-condensed"
+    },
+    {
+      "assetName": "Noto Sans SC (400/500)",
+      "author": "Google — Noto Fonts",
+      "sourceUrl": "https://fonts.google.com/noto/specimen/Noto+Sans+SC",
+      "license": "SIL Open Font License 1.1",
+      "modificationAllowed": true,
+      "attributionRequired": false,
+      "commercialUseAllowed": true,
+      "localCopyPath": "node_modules/@fontsource/noto-sans-sc"
+    },
+    {
+      "assetName": "Environment map",
+      "author": "procedural (drei Environment + Lightformers, rendered at runtime)",
+      "sourceUrl": "local — src/scene/Lighting.tsx",
+      "license": "Project original",
+      "modificationAllowed": true,
+      "attributionRequired": false,
+      "commercialUseAllowed": true,
+      "localCopyPath": "src/scene/Lighting.tsx",
+      "notes": "No external HDRI is downloaded at runtime. Poly Haven (source S6) is registered for a future HDRI step; version will be recorded when adopted."
+    }
+  ]
+}

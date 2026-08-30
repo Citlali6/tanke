@@ -1,0 +1,31 @@
+{
+  "glbPath": "models/leopard2a6_buh_v1.glb",
+  "lowGlbPath": "models/leopard2a6_buh_low.glb",
+  "source": {
+    "modelId": "leo2a6_buh",
+    "variant": "Leopard 2 A6",
+    "author": "buh",
+    "url": "https://sketchfab.com/3d-models/leopard-2-a6-7cb23d5322df4b409a880de635826067",
+    "license": "CC-BY-4.0",
+    "attribution": "This work is based on \"Leopard 2 A6\" (https://sketchfab.com/3d-models/leopard-2-a6-7cb23d5322df4b409a880de635826067) by buh (https://sketchfab.com/buh-late) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/).",
+    "obtainedVia": "Kevin-Liu-01/Claude-of-Tanks public GitHub mirror (commit 616b493), attribution recorded per CC-BY-4.0"
+  },
+  "normalize": {
+    "rotateYDeg": -90,
+    "groundOffsetY": 1.08,
+    "scale": 1.0
+  },
+  "mapping": {
+    "exact": {
+      "body": { "part": "hull_shell", "shell": true },
+      "turret": { "part": "group_turret", "shell": true },
+      "gun": { "part": "group_gun", "shell": true },
+      "track": { "part": "track_group_R", "shell": true },
+      "track.001": { "part": "track_group_L", "shell": true }
+    },
+    "pattern": {
+      "wheel": { "part": "roadwheels_auto", "shell": true }
+    },
+    "fallback": { "part": "hull_shell", "shell": true }
+  }
+}

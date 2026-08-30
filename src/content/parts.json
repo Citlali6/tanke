@@ -1,0 +1,723 @@
+{
+  "parts": [
+    {
+      "id": "group_turret",
+      "systemId": "S2_TURRET",
+      "nodeName": "turret",
+      "nameEn": "Turret Group",
+      "nameZh": "炮塔组",
+      "summaryEn": "Explode group for the whole turret.",
+      "summaryZh": "整个炮塔的爆炸分组。",
+      "materialSlot": "turret",
+      "explode": { "dir": [0.25, 1, 0], "distance": 1.5, "range": [0.15, 0.6] }
+    },
+    {
+      "id": "group_gun",
+      "systemId": "S3_ARMAMENT",
+      "nodeName": "gun",
+      "nameEn": "Main Gun Group",
+      "nameZh": "主炮组",
+      "summaryEn": "Explode group for mantlet and gun tube.",
+      "summaryZh": "炮盾与主炮身管的爆炸分组。",
+      "materialSlot": "barrel",
+      "explode": { "dir": [1, 0.35, 0], "distance": 1.7, "range": [0.3, 0.75] }
+    },
+    {
+      "id": "hull_shell",
+      "systemId": "S1_HULL",
+      "nodeName": "body",
+      "nameEn": "Hull",
+      "nameZh": "车体",
+      "summaryEn": "Welded steel body carrying every other system.",
+      "summaryZh": "承载全部系统的焊接钢制车体。",
+      "materialSlot": "hull",
+      "factsZh": [
+        "焊接钢制车体，前部为大倾角首上装甲",
+        "驾驶位位于车体前部右侧",
+        "后部动力包可整体吊装维护"
+      ],
+      "factsEn": [
+        "Welded steel hull with a steeply sloped glacis",
+        "Driver seated at the front right",
+        "Rear powerpack removable as a unit"
+      ],
+      "descriptionZh": "车体是坦克的基础：武器、观瞄、动力与乘员全部安装在这个焊接钢结构内。Leopard 2 的车体前部采用大倾角设计，倾斜的表面让来袭弹丸更难有效作用；车体后部集中了动力、传动与冷却系统，并以“动力包”方式集成，便于整体更换维护。理解车体布局，是理解整车系统关系的第一步——乘员、弹药、油料与动力在车内如何排布，直接决定了这辆机器的工作方式。",
+      "descriptionEn": "The hull is the tank's foundation: weapon, optics, powerpack and crew all live inside this welded steel structure. The Leopard 2's front hull uses a steeply sloped glacis, and the rear concentrates engine, transmission and cooling into a removable powerpack. Understanding this layout is the first step to understanding the vehicle — how crew, ammunition, fuel and power are arranged defines how the whole machine works.",
+      "related": ["engine_volume", "driver_proxy"],
+      "sourceRefs": ["S1", "S4"]
+    },
+    {
+      "id": "driver_hatch",
+      "systemId": "S1_HULL",
+      "nodeName": "driver_hatch",
+      "nameEn": "Driver Hatch",
+      "nameZh": "驾驶舱盖",
+      "summaryEn": "Driver's roof hatch with periscope block.",
+      "summaryZh": "驾驶员舱盖与潜望镜组。",
+      "materialSlot": "hull"
+    },
+    {
+      "id": "side_skirt_L",
+      "systemId": "S1_HULL",
+      "nodeName": "side_skirt_L",
+      "nameEn": "Left Side Skirt",
+      "nameZh": "左侧裙板",
+      "summaryEn": "Armored skirt covering the upper track run.",
+      "summaryZh": "覆盖履带上部的装甲裙板。",
+      "materialSlot": "hull",
+      "explode": { "dir": [0, 0, -1], "distance": 0.7, "range": [0, 0.3] }
+    },
+    {
+      "id": "side_skirt_R",
+      "systemId": "S1_HULL",
+      "nodeName": "side_skirt_R",
+      "nameEn": "Right Side Skirt",
+      "nameZh": "右侧裙板",
+      "summaryEn": "Armored skirt covering the upper track run.",
+      "summaryZh": "覆盖履带上部的装甲裙板。",
+      "materialSlot": "hull",
+      "explode": { "dir": [0, 0, 1], "distance": 0.7, "range": [0, 0.3] }
+    },
+    {
+      "id": "turret_shell",
+      "systemId": "S2_TURRET",
+      "nodeName": "turret",
+      "nameEn": "Turret",
+      "nameZh": "炮塔",
+      "summaryEn": "Independently rotating fighting compartment.",
+      "summaryZh": "可独立旋转的战斗舱。",
+      "materialSlot": "turret",
+      "factsZh": [
+        "由动力驱动，独立于车体旋转",
+        "双向稳定器支撑行进间瞄准",
+        "集成主炮、观瞄与三名乘员工位"
+      ],
+      "factsEn": [
+        "Powered rotation, independent of the hull",
+        "Two-axis stabilization for firing on the move",
+        "Houses the gun, sights and three crew stations"
+      ],
+      "descriptionZh": "炮塔是坦克的“战斗舱”：主炮、并列机枪、观瞄设备和车长/炮长/装填手的工作位都安装在这里。它由动力驱动装置带动，可以独立于车体朝任意方向旋转，双向稳定器让火炮在行进间保持指向。炮塔能旋转意味着“车往哪开”与“炮往哪打”被解耦——车体由驾驶员控制穿越地形，炮塔由车长与炮长控制指向目标，两者互不干扰。这是现代坦克机动与火力配合的基础结构。",
+      "descriptionEn": "The turret is the tank's fighting compartment: main gun, coaxial machine gun, sights and the stations of commander, gunner and loader. A powered drive rotates it independently of the hull, and two-axis stabilization keeps the gun on target while moving. A rotating turret decouples 'where the tank goes' from 'where the gun points' — the driver handles terrain while the commander and gunner handle the fight. That decoupling is the structural basis of modern tank tactics.",
+      "related": ["main_gun", "commander_sight", "loader_proxy"],
+      "sourceRefs": ["S1", "S3", "S4"]
+    },
+    {
+      "id": "commander_hatch",
+      "systemId": "S2_TURRET",
+      "nodeName": "commander_hatch",
+      "nameEn": "Commander Hatch",
+      "nameZh": "车长舱盖",
+      "summaryEn": "Commander's roof hatch.",
+      "summaryZh": "车长顶部舱盖。",
+      "materialSlot": "turret"
+    },
+    {
+      "id": "loader_hatch",
+      "systemId": "S2_TURRET",
+      "nodeName": "loader_hatch",
+      "nameEn": "Loader Hatch",
+      "nameZh": "装填手舱盖",
+      "summaryEn": "Loader's roof hatch.",
+      "summaryZh": "装填手顶部舱盖。",
+      "materialSlot": "turret"
+    },
+    {
+      "id": "turret_bustle",
+      "systemId": "S2_TURRET",
+      "nodeName": "turret_bustle",
+      "nameEn": "Turret Bustle",
+      "nameZh": "炮塔尾舱",
+      "summaryEn": "Rear stowage and equipment space.",
+      "summaryZh": "炮塔后部储物与设备空间。",
+      "materialSlot": "turret"
+    },
+    {
+      "id": "crosswind_sensor",
+      "systemId": "S6_VISION",
+      "nodeName": "crosswind_sensor",
+      "nameEn": "Crosswind Sensor",
+      "nameZh": "横风传感器",
+      "summaryEn": "Feeds crosswind data to the fire control chain.",
+      "summaryZh": "为火控链路提供横风数据。",
+      "materialSlot": "detail"
+    },
+    {
+      "id": "main_gun",
+      "systemId": "S3_ARMAMENT",
+      "nodeName": "gun",
+      "nameEn": "120 mm Smoothbore Gun",
+      "nameZh": "120 mm 滑膛炮",
+      "summaryEn": "Why a modern MBT relies on a large-caliber smoothbore.",
+      "summaryZh": "为什么现代主战坦克使用大口径滑膛炮。",
+      "materialSlot": "barrel",
+      "factsZh": [
+        "口径 120 mm，A7V 采用 L55 A1 型身管",
+        "滑膛设计，发射尾翼稳定弹种",
+        "更长的 L55 身管较早期 L44 提升弹道性能"
+      ],
+      "factsEn": [
+        "120 mm smoothbore with L55 A1 tube on the A7V",
+        "Fires fin-stabilized ammunition",
+        "The longer L55 tube improved ballistics over the earlier L44"
+      ],
+      "descriptionZh": "现代主战坦克普遍选择大口径滑膛炮，核心原因在于弹种与内弹道效率。滑膛炮管内没有膛线，弹丸依靠尾翼稳定飞行，更适合发射初速高、长径比大的尾翼稳定脱壳穿甲弹与多用途弹。Leopard 2 系列早期装备 L44 型 120 mm 滑膛炮，A7V 升级为更长的 L55 A1，弹丸在管内加速时间更长，出膛动能与远距离弹道性能更好。对一辆约 63.9 吨的战斗车辆而言，主炮、观瞄与火控共同构成一个“发现—决策—命中”的链条，而主炮是这个链条的末端执行环节。",
+      "descriptionEn": "Modern main battle tanks rely on large-caliber smoothbore guns because of ammunition design and interior ballistics. A smooth barrel has no rifling: fin-stabilized projectiles fly straight on their own, which suits long-rod kinetic penetrators and multi-purpose rounds. The Leopard 2 family originally used the L44 120 mm gun; the A7V carries the longer L55 A1, giving the projectile a longer acceleration path, higher muzzle energy and better long-range ballistics. For a 63.9 t fighting vehicle, gun, sights and fire control form a chain of finding, deciding and hitting — the gun is the final actuator of that chain.",
+      "related": ["gunner_sight", "commander_sight", "gun_mantlet"],
+      "sourceRefs": ["S1", "S2", "S4"]
+    },
+    {
+      "id": "gun_mantlet",
+      "systemId": "S2_TURRET",
+      "nodeName": "gun_mantlet",
+      "nameEn": "Gun Mantlet",
+      "nameZh": "炮盾",
+      "summaryEn": "The moving joint between gun and turret.",
+      "summaryZh": "主炮与炮塔之间“会动的接缝”。",
+      "materialSlot": "turret",
+      "factsZh": [
+        "随主炮一起俯仰运动",
+        "掩护耳轴与俯仰机构区域",
+        "保持炮塔正面外形连续"
+      ],
+      "factsEn": [
+        "Elevates and depresses with the gun",
+        "Covers the trunnion and elevation gap",
+        "Keeps the turret front aerodynamically continuous"
+      ],
+      "descriptionZh": "炮盾是覆盖主炮与炮塔结合部的结构，随火炮一起俯仰。它的第一职责是保护耳轴、俯仰机构和防盾开缝，避免破片与轻武器火力从这里进入战斗舱；同时也让炮塔正面外形连续，减少对观瞄的干扰。在不同批次上，炮盾的形状与构成有所调整，但其功能定位自 Leopard 2 服役以来没有变化：它是主炮与炮塔之间那条“会动的接缝”的守护者，也是理解“火炮相对炮塔可俯仰”这一结构的直观入口。",
+      "descriptionEn": "The mantlet covers the joint between gun and turret and moves with the gun in elevation. Its first job is protecting the trunnions, elevation gear and the gap in the turret front from fragments and small-arms fire; it also keeps the turret front continuous so it does not disturb the sights. Its exact shape varies between batches, but the role has not changed since the Leopard 2 entered service: it guards the moving seam between gun and turret — and it is the clearest place to see that the gun can elevate independently of the turret.",
+      "related": ["main_gun", "turret_shell"],
+      "sourceRefs": ["S1", "S4"]
+    },
+    {
+      "id": "coax_mg_proxy",
+      "systemId": "S3_ARMAMENT",
+      "nodeName": "coax_mg_proxy",
+      "nameEn": "Coaxial MG (Conceptual)",
+      "nameZh": "并列机枪（概念示意）",
+      "summaryEn": "Conceptual placeholder for the coaxial machine gun.",
+      "summaryZh": "并列机枪的概念示意位置。",
+      "isConceptual": true,
+      "materialSlot": "detail"
+    },
+    {
+      "id": "smoke_launcher_groups",
+      "systemId": "S3_ARMAMENT",
+      "nodeName": "smoke_launcher_groups",
+      "nameEn": "Smoke Launchers",
+      "nameZh": "烟幕弹发射器",
+      "summaryEn": "Concealment system on the turret sides.",
+      "summaryZh": "炮塔两侧的遮蔽系统。",
+      "materialSlot": "detail"
+    },
+    {
+      "id": "track_group_L",
+      "systemId": "S4_MOBILITY",
+      "nodeName": "track.001",
+      "nameEn": "Left Track Group",
+      "nameZh": "左侧行走组",
+      "summaryEn": "Track band, wheels and sprocket as one unit.",
+      "summaryZh": "履带、负重轮与主动轮的整体。",
+      "materialSlot": "track",
+      "explode": { "dir": [0, -0.05, -1], "distance": 1.15, "range": [0, 0.4] }
+    },
+    {
+      "id": "track_group_R",
+      "systemId": "S4_MOBILITY",
+      "nodeName": "track",
+      "nameEn": "Right Track Group",
+      "nameZh": "右侧行走组",
+      "summaryEn": "Track band, wheels and sprocket as one unit.",
+      "summaryZh": "履带、负重轮与主动轮的整体。",
+      "materialSlot": "track",
+      "explode": { "dir": [0, -0.05, 1], "distance": 1.15, "range": [0, 0.4] }
+    },
+    {
+      "id": "track_L",
+      "systemId": "S4_MOBILITY",
+      "nodeName": "track_L",
+      "nameEn": "Left Track",
+      "nameZh": "左侧履带",
+      "summaryEn": "Continuous ground-contact surface.",
+      "summaryZh": "连续的接地表面。",
+      "materialSlot": "track",
+      "factsZh": [
+        "上百块金属履带板铰接成闭环",
+        "大接地面积分摊约 63.9 吨重量",
+        "泥泞、雪地与废墟中仍可通过"
+      ],
+      "factsEn": [
+        "Hundreds of linked metal pads form a closed loop",
+        "Spreads roughly 63.9 t over a large footprint",
+        "Keeps moving through mud, snow and rubble"
+      ],
+      "descriptionZh": "两条履带是坦克与地面唯一的接触。每条履带由上百块金属履带板铰接而成，绕主动轮、诱导轮与负重轮形成闭环，把整车约 63.9 吨的重量分散到大得多的接地面积上。相比轮式车辆，履带让坦克在泥泞、雪地、废墟和陡坡上仍能保持通过能力，也为跨越壕沟和攀爬台阶提供了几何条件。履带还是坦克“转向”的另一半：两侧履带速度不同，车辆便实现转向，甚至可以原地掉头。",
+      "descriptionEn": "The two tracks are the tank's only contact with the ground. Each track is a closed loop of hundreds of linked metal pads running over the sprocket, idler and road wheels, spreading roughly 63.9 tonnes over a much larger footprint. Compared with wheels, tracks keep the vehicle moving through mud, snow, rubble and steep slopes, and give it the geometry to cross trenches and climb steps. Tracks are also half of the steering system: differing track speeds turn the tank — even in place.",
+      "related": ["roadwheels_R", "drive_sprocket_R", "suspension_proxy"],
+      "sourceRefs": ["S1", "S4"]
+    },
+    {
+      "id": "track_R",
+      "systemId": "S4_MOBILITY",
+      "nodeName": "track_R",
+      "nameEn": "Right Track",
+      "nameZh": "右侧履带",
+      "summaryEn": "Continuous ground-contact surface.",
+      "summaryZh": "连续的接地表面。",
+      "materialSlot": "track",
+      "factsZh": [
+        "上百块金属履带板铰接成闭环",
+        "大接地面积分摊约 63.9 吨重量",
+        "泥泞、雪地与废墟中仍可通过"
+      ],
+      "factsEn": [
+        "Hundreds of linked metal pads form a closed loop",
+        "Spreads roughly 63.9 t over a large footprint",
+        "Keeps moving through mud, snow and rubble"
+      ],
+      "descriptionZh": "两条履带是坦克与地面唯一的接触。每条履带由上百块金属履带板铰接而成，绕主动轮、诱导轮与负重轮形成闭环，把整车约 63.9 吨的重量分散到大得多的接地面积上。相比轮式车辆，履带让坦克在泥泞、雪地、废墟和陡坡上仍能保持通过能力，也为跨越壕沟和攀爬台阶提供了几何条件。履带还是坦克“转向”的另一半：两侧履带速度不同，车辆便实现转向，甚至可以原地掉头。",
+      "descriptionEn": "The two tracks are the tank's only contact with the ground. Each track is a closed loop of hundreds of linked metal pads running over the sprocket, idler and road wheels, spreading roughly 63.9 tonnes over a much larger footprint. Compared with wheels, tracks keep the vehicle moving through mud, snow, rubble and steep slopes, and give it the geometry to cross trenches and climb steps. Tracks are also half of the steering system: differing track speeds turn the tank — even in place.",
+      "related": ["roadwheels_L", "drive_sprocket_L", "suspension_proxy"],
+      "sourceRefs": ["S1", "S4"]
+    },
+    {
+      "id": "drive_sprocket_L",
+      "systemId": "S4_MOBILITY",
+      "nodeName": "drive_sprocket_L",
+      "nameEn": "Left Drive Sprocket",
+      "nameZh": "左主动轮",
+      "summaryEn": "Rear sprocket that actually drives the track.",
+      "summaryZh": "位于车尾、真正驱动履带的轮子。",
+      "materialSlot": "steelWheel",
+      "factsZh": [
+        "位于车体后部",
+        "由传动输出驱动履带",
+        "识别主动轮即可读出动力流向"
+      ],
+      "factsEn": [
+        "Mounted at the rear of the hull",
+        "Driven by the transmission output",
+        "Its position reveals the power flow"
+      ],
+      "descriptionZh": "主动轮是真正“驱动”履带的轮子：传动系统的输出扭矩带动它旋转，履带板被依次拨动、卷绕并铺到地面上，车辆便向前运动。Leopard 2 的主动轮布置在车体后部。识别一台坦克的主动轮位置，是理解其动力流向的捷径——从后部的发动机与传动出发，扭矩到达主动轮，再到履带与地面。掌握了这条路径，也就掌握了“64 吨的机器为什么会动”。",
+      "descriptionEn": "The drive sprocket is the wheel that actually drives the track: transmission torque turns it, the track pads are picked up, wrapped around and laid down on the ground, and the vehicle moves. On the Leopard 2 the sprockets sit at the rear. Finding the sprocket is the fastest way to read a tank's power flow — from the rear engine and transmission, out to the sprockets, down through the tracks into the ground. Follow that path and you understand why a 63.9-tonne machine moves at all.",
+      "related": ["transmission_volume", "track_L"],
+      "sourceRefs": ["S1", "S4"]
+    },
+    {
+      "id": "drive_sprocket_R",
+      "systemId": "S4_MOBILITY",
+      "nodeName": "drive_sprocket_R",
+      "nameEn": "Right Drive Sprocket",
+      "nameZh": "右主动轮",
+      "summaryEn": "Rear sprocket that actually drives the track.",
+      "summaryZh": "位于车尾、真正驱动履带的轮子。",
+      "materialSlot": "steelWheel",
+      "factsZh": [
+        "位于车体后部",
+        "由传动输出驱动履带",
+        "识别主动轮即可读出动力流向"
+      ],
+      "factsEn": [
+        "Mounted at the rear of the hull",
+        "Driven by the transmission output",
+        "Its position reveals the power flow"
+      ],
+      "descriptionZh": "主动轮是真正“驱动”履带的轮子：传动系统的输出扭矩带动它旋转，履带板被依次拨动、卷绕并铺到地面上，车辆便向前运动。Leopard 2 的主动轮布置在车体后部。识别一台坦克的主动轮位置，是理解其动力流向的捷径——从后部的发动机与传动出发，扭矩到达主动轮，再到履带与地面。掌握了这条路径，也就掌握了“64 吨的机器为什么会动”。",
+      "descriptionEn": "The drive sprocket is the wheel that actually drives the track: transmission torque turns it, the track pads are picked up, wrapped around and laid down on the ground, and the vehicle moves. On the Leopard 2 the sprockets sit at the rear. Finding the sprocket is the fastest way to read a tank's power flow — from the rear engine and transmission, out to the sprockets, down through the tracks into the ground. Follow that path and you understand why a 63.9-tonne machine moves at all.",
+      "related": ["transmission_volume", "track_R"],
+      "sourceRefs": ["S1", "S4"]
+    },
+    {
+      "id": "idler_L",
+      "systemId": "S4_MOBILITY",
+      "nodeName": "idler_L",
+      "nameEn": "Left Idler",
+      "nameZh": "左诱导轮",
+      "summaryEn": "Front wheel guiding and tensioning the track.",
+      "summaryZh": "车首引导并张紧履带的轮子。",
+      "materialSlot": "steelWheel"
+    },
+    {
+      "id": "idler_R",
+      "systemId": "S4_MOBILITY",
+      "nodeName": "idler_R",
+      "nameEn": "Right Idler",
+      "nameZh": "右诱导轮",
+      "summaryEn": "Front wheel guiding and tensioning the track.",
+      "summaryZh": "车首引导并张紧履带的轮子。",
+      "materialSlot": "steelWheel"
+    },
+    {
+      "id": "roadwheels_L",
+      "systemId": "S4_MOBILITY",
+      "nodeName": "roadwheels_L",
+      "nameEn": "Left Road Wheels",
+      "nameZh": "左负重轮",
+      "summaryEn": "Seven wheels carrying the hull on suspension arms.",
+      "summaryZh": "通过悬挂支撑车体的七对负重轮。",
+      "materialSlot": "steelWheel",
+      "factsZh": [
+        "每侧七只负重轮",
+        "轮轴经悬挂装置与车体相连",
+        "让车轮贴合起伏、车体保持平稳"
+      ],
+      "factsEn": [
+        "Seven road wheels per side",
+        "Each arm connects to the hull through suspension",
+        "Wheels follow the ground while the hull stays steady"
+      ],
+      "descriptionZh": "负重轮把车体重量传递给履带。Leopard 2 每侧有七只负重轮，轮轴通过悬挂装置与车体相连。在起伏地形上，悬挂不断压缩回弹，让车轮尽量贴合地面、车体保持平稳——这既保护乘员与设备，也让行进间观瞄与射击成为可能。负重轮的橡胶缘还起降噪与减振作用。观察一辆坦克的负重轮数量与布局，是快速识别其底盘设计传统的入口。",
+      "descriptionEn": "Road wheels carry the hull's weight onto the track. The Leopard 2 has seven per side, each arm connected to the hull through the suspension. Over rough ground the suspension compresses and rebounds, letting the wheels follow the terrain while the hull stays comparatively steady — protecting crew and equipment, and making gunnery on the move possible. The rubber tyres also cut noise and vibration. Counting and placing a tank's road wheels is a quick way to read its design lineage.",
+      "related": ["suspension_proxy", "track_R"],
+      "sourceRefs": ["S1", "S4"]
+    },
+    {
+      "id": "roadwheels_R",
+      "systemId": "S4_MOBILITY",
+      "nodeName": "roadwheels_R",
+      "nameEn": "Right Road Wheels",
+      "nameZh": "右负重轮",
+      "summaryEn": "Seven wheels carrying the hull on suspension arms.",
+      "summaryZh": "通过悬挂支撑车体的七对负重轮。",
+      "materialSlot": "steelWheel",
+      "factsZh": [
+        "每侧七只负重轮",
+        "轮轴经悬挂装置与车体相连",
+        "让车轮贴合起伏、车体保持平稳"
+      ],
+      "factsEn": [
+        "Seven road wheels per side",
+        "Each arm connects to the hull through suspension",
+        "Wheels follow the ground while the hull stays steady"
+      ],
+      "descriptionZh": "负重轮把车体重量传递给履带。Leopard 2 每侧有七只负重轮，轮轴通过悬挂装置与车体相连。在起伏地形上，悬挂不断压缩回弹，让车轮尽量贴合地面、车体保持平稳——这既保护乘员与设备，也让行进间观瞄与射击成为可能。负重轮的橡胶缘还起降噪与减振作用。观察一辆坦克的负重轮数量与布局，是快速识别其底盘设计传统的入口。",
+      "descriptionEn": "Road wheels carry the hull's weight onto the track. The Leopard 2 has seven per side, each arm connected to the hull through the suspension. Over rough ground the suspension compresses and rebounds, letting the wheels follow the terrain while the hull stays comparatively steady — protecting crew and equipment, and making gunnery on the move possible. The rubber tyres also cut noise and vibration. Counting and placing a tank's road wheels is a quick way to read its design lineage.",
+      "related": ["suspension_proxy", "track_L"],
+      "sourceRefs": ["S1", "S4"]
+    },
+    {
+      "id": "suspension_proxy",
+      "systemId": "S4_MOBILITY",
+      "nodeName": "suspension_proxy",
+      "nameEn": "Suspension (Conceptual)",
+      "nameZh": "悬挂系统（概念示意）",
+      "summaryEn": "Conceptual volume for the torsion-bar suspension.",
+      "summaryZh": "扭杆悬挂的概念示意体块。",
+      "isConceptual": true,
+      "materialSlot": "proxy",
+      "factsZh": [
+        "扭杆式悬挂（公开资料）",
+        "减振装置抑制车体震荡",
+        "行进间射击的结构基础"
+      ],
+      "factsEn": [
+        "Torsion-bar suspension (public sources)",
+        "Dampers suppress hull oscillation",
+        "The structural basis for firing on the move"
+      ],
+      "descriptionZh": "Leopard 2 采用扭杆式悬挂：每只负重轮的平衡肘由一根横穿车体的扭杆支撑，地面起伏通过轮子扭转扭杆储能、再缓慢释放，配合减振器吸收震荡。悬挂系统在约 63.9 吨的车体与崎岖地面之间充当“机械缓冲层”，让高速越野成为可能，也为行进间观瞄与射击提供了稳定平台。没有这套系统，履带带来的通过能力只能“走得了”，而无法“打得中”。",
+      "descriptionEn": "The Leopard 2 uses torsion-bar suspension: each road wheel's arm is supported by a bar spanning the hull. Ground undulations twist the bar, which stores the energy and releases it slowly, while dampers absorb oscillation. This suspension is the mechanical buffer between a 63.9-tonne hull and broken ground — it makes high-speed cross-country movement possible and gives the sights and gun a stable enough platform to work on the move. Without it, tracks would only get the tank there; they would not let it hit anything on arrival.",
+      "related": ["roadwheels_L", "track_L"],
+      "sourceRefs": ["S1", "S4"]
+    },
+    {
+      "id": "engine_volume",
+      "systemId": "S5_POWER",
+      "nodeName": "engine_volume",
+      "nameEn": "Powerpack (Conceptual)",
+      "nameZh": "动力舱（概念示意）",
+      "summaryEn": "Where roughly 1,500 PS live in the rear hull.",
+      "summaryZh": "车尾容纳约 1,500 PS 动力的舱段。",
+      "isConceptual": true,
+      "materialSlot": "proxy",
+      "factsZh": [
+        "约 1,500 PS / 1,100 kW 功率级别",
+        "动力包后置，集成发动机与传动",
+        "A7V 强化冷却与三防能力（公开资料）"
+      ],
+      "factsEn": [
+        "Around 1,500 PS / 1,100 kW",
+        "Rear powerpack integrating engine and transmission",
+        "A7V added improved cooling and NBC capability (public sources)"
+      ],
+      "descriptionZh": "Leopard 2 的动力舱位于车体后部，发动机、传动与冷却系统以“动力包”的方式集成在一起，便于整体维护更换。公开资料显示 A7V 使用 1,500 PS / 1,100 kW 级别的发动机，并在冷却与三防系统上做了明显改进。对一辆约 63.9 吨的车辆来说，功率密度决定了加速与爬坡能力，而冷却决定了这台机器能否长时间维持高功率输出——动力不只是“马力大”，而是一套需要散热、供气与传动配合的完整系统。",
+      "descriptionEn": "The Leopard 2's powerpack sits at the rear of the hull: engine, transmission and cooling are integrated as a unit that can be serviced as a whole. Public sources describe the A7V's engine at the 1,500 PS / 1,100 kW level with notable improvements to cooling and NBC systems. For a 63.9-tonne vehicle, power density drives acceleration and gradient ability, while cooling determines how long that power can be sustained — the powertrain is not just 'big horsepower' but a complete system of heat, air and torque.",
+      "related": ["transmission_volume", "cooling_volume"],
+      "sourceRefs": ["S1", "S2", "S3"]
+    },
+    {
+      "id": "transmission_volume",
+      "systemId": "S5_POWER",
+      "nodeName": "transmission_volume",
+      "nameEn": "Transmission (Conceptual)",
+      "nameZh": "传动装置（概念示意）",
+      "summaryEn": "Changes and routes torque to the sprockets.",
+      "summaryZh": "改变并将扭矩传递给主动轮。",
+      "isConceptual": true,
+      "materialSlot": "proxy",
+      "factsZh": [
+        "与发动机集成为后置动力包",
+        "变矩、转向与制动功能一体",
+        "将扭矩分配给两侧主动轮"
+      ],
+      "factsEn": [
+        "Integrated with the engine as a rear powerpack",
+        "Combines torque conversion, steering and braking",
+        "Routes torque to both drive sprockets"
+      ],
+      "descriptionZh": "传动装置紧挨发动机安装在车体后部，与发动机共同构成可整体吊装的“动力包”。它把发动机的高转速扭矩转换为履带需要的牵引力，并承担转向与制动——坦克两侧履带速度不同即可转向，甚至能原地掉头。公开资料中，Leopard 2 的传动具备液力变矩与双流转向能力，是 63.9 吨车体保持灵活机动的关键之一。动力包一体化设计还带来维护优势：整体吊出，快速更换。",
+      "descriptionEn": "The transmission sits directly behind the engine, together forming a rear powerpack that can be lifted out as one unit. It converts the engine's high-revving torque into the tractive force the tracks need, and it also steers and brakes: the tank turns by running its two tracks at different speeds, even in place. Public sources describe the Leopard 2's transmission with hydrodynamic torque conversion and dual-flow steering — a key to keeping a 63.9-tonne hull agile. The integrated design also pays off in maintenance: the whole pack lifts out for replacement.",
+      "related": ["engine_volume", "drive_sprocket_R"],
+      "sourceRefs": ["S1", "S4"]
+    },
+    {
+      "id": "cooling_volume",
+      "systemId": "S5_POWER",
+      "nodeName": "cooling_volume",
+      "nameEn": "Cooling (Conceptual)",
+      "nameZh": "冷却系统（概念示意）",
+      "summaryEn": "Radiator volume under the rear deck.",
+      "summaryZh": "车尾甲板下的散热体块。",
+      "isConceptual": true,
+      "materialSlot": "proxy",
+      "factsZh": [
+        "大功率柴油机需要强制散热",
+        "A7V 强化冷却能力（公开资料）",
+        "决定高功率能否持续输出"
+      ],
+      "factsEn": [
+        "A 1,500 PS-class diesel needs forced cooling",
+        "A7V improved cooling capacity (public sources)",
+        "Determines how long full power can be sustained"
+      ],
+      "descriptionZh": "1,500 PS 级的发动机同时也是一台巨大的“发热器”。冷却系统负责把缸体、机油与传动油的热量持续带走，发动机才能长时间维持高功率输出。公开资料提到 A7V 针对冷却系统做了改进——这不是锦上添花：在高温环境或持续越野时，冷却能力直接决定这台机器是继续冲锋还是被迫降速停机。车尾甲板上的格栅，就是这套系统的“呼吸口”。",
+      "descriptionEn": "A 1,500 PS-class engine is also a giant heater. The cooling system continuously carries heat away from the block, oil and transmission so the engine can hold high power output. Public sources note that the A7V specifically improved its cooling — not a luxury: in hot climates or sustained cross-country movement, cooling decides whether the machine keeps pushing or is forced to slow down and stop. The grilles on the rear deck are this system's lungs.",
+      "related": ["engine_volume", "apu_volume"],
+      "sourceRefs": ["S1", "S2", "S3"]
+    },
+    {
+      "id": "apu_volume",
+      "systemId": "S5_POWER",
+      "nodeName": "apu_volume",
+      "nameEn": "Auxiliary Power (Conceptual)",
+      "nameZh": "辅助动力（概念示意）",
+      "summaryEn": "Supplies power when the main engine is off.",
+      "summaryZh": "主发动机关闭时的电力来源。",
+      "isConceptual": true,
+      "materialSlot": "proxy",
+      "factsZh": [
+        "主发动机关闭时提供电力",
+        "支持静默观察、电台与设备运转",
+        "降低油耗、噪音与热特征"
+      ],
+      "factsEn": [
+        "Provides power with the main engine off",
+        "Runs optics, radio and equipment in silent watch",
+        "Cuts fuel use, noise and heat signature"
+      ],
+      "descriptionZh": "辅助动力单元（APU）是一台小功率发电装置。当主发动机关闭时，它为观瞄、电台、火控和通风系统提供电力——让乘员在静止待命时，不必为了照明和通风就点燃 1,500 PS 的主发动机。这既节省燃油、延长战场上“静默值守”的时间，也降低了噪音与热特征。A7V 在动力与供电方面的改进（公开资料），正是围绕这类“长时间待命”需求展开的。",
+      "descriptionEn": "The auxiliary power unit (APU) is a small generator. With the main engine shut down, it powers the sights, radio, fire control and ventilation — so a crew holding position does not have to light up a 1,500 PS engine just to run a radio. That saves fuel, extends how long the tank can sit in silent watch, and keeps its noise and heat signature down. The A7V's power and supply improvements (public sources) serve exactly this kind of long-duration holding.",
+      "related": ["engine_volume", "cooling_volume"],
+      "sourceRefs": ["S1", "S2", "S4"]
+    },
+    {
+      "id": "nbc_proxy",
+      "systemId": "S7_PROTECTION",
+      "nodeName": "nbc_proxy",
+      "nameEn": "NBC / Filtration (Conceptual)",
+      "nameZh": "三防系统（概念示意）",
+      "summaryEn": "Conceptual volume for overpressure and filtration.",
+      "summaryZh": "超压与过滤系统的概念体块。",
+      "isConceptual": true,
+      "materialSlot": "proxy",
+      "factsZh": [
+        "超压与过滤系统（概念示意）",
+        "A7V 强化三防能力（公开资料）",
+        "生存性不止于装甲"
+      ],
+      "factsEn": [
+        "Overpressure and filtration (conceptual volume)",
+        "A7V improved NBC capability (public sources)",
+        "Survivability is more than armour"
+      ],
+      "descriptionZh": "坦克的生存性不只有装甲。三防（核生化）系统通过车内超压与过滤装置，让乘员在受污染环境中不必穿戴笨重的防护服作战，同时维持通风与供氧。公开资料提到 A7V 在三防系统上做了强化，与改进的冷却系统同属“长时间、恶劣条件下持续作战”的能力建设。理解这一点，才能理解现代坦克的防护是一个从装甲、形体到空气质量的完整体系。",
+      "descriptionEn": "Survivability is more than armour. The NBC (nuclear/biological/chemical) system keeps a slight overpressure inside the crew compartment and filters incoming air, letting the crew keep fighting in a contaminated environment without clumsy protective suits while ventilation and oxygen continue. Public sources note that the A7V strengthened its NBC system alongside the improved cooling — both are about sustained operation in bad conditions for long periods. Modern tank protection is a complete system: armour, shape, and air quality together.",
+      "related": ["hull_shell", "cooling_volume"],
+      "sourceRefs": ["S1", "S2"]
+    },
+    {
+      "id": "commander_sight",
+      "systemId": "S6_VISION",
+      "nodeName": "commander_sight",
+      "nameEn": "Commander Panoramic Sight",
+      "nameZh": "车长周视观瞄",
+      "summaryEn": "The commander's independent window on the world.",
+      "summaryZh": "车长的“全景观察窗口”。",
+      "materialSlot": "optic",
+      "factsZh": [
+        "周视观察，不随炮塔当前朝向受限",
+        "具备稳定与热成像观察通道（公开资料提及第三代热成像）",
+        "支持车长搜索目标后交由炮长精确瞄准的协作方式"
+      ],
+      "factsEn": [
+        "Panoramic view, independent of turret orientation",
+        "Stabilized day and thermal channels (3rd-gen thermal per public sources)",
+        "Enables hunter-killer teamwork with the gunner"
+      ],
+      "descriptionZh": "车长的职责是观察全局、做出决策，而不是只盯着炮塔正对的方向。因此车长拥有一个可以 360° 旋转、独立稳定的周视观瞄设备：无论炮塔指向哪里，车长都能持续搜索周围环境。公开资料提及豹 2 后期型号的车长观瞄具备第三代热成像能力，夜间与恶劣天候下依然可以观察。这种“车长先发现、炮长再精瞄”的分工，是现代坦克观察体系的核心设计。",
+      "descriptionEn": "The commander's job is to see the whole situation and make decisions — not to stare where the turret happens to point. The panoramic sight gives him a stabilized, independently rotating window on the world: whatever the turret is doing, he keeps searching the surroundings. Public sources note that later Leopard 2 variants carry third-generation thermal imaging, keeping the commander effective at night and in poor weather. This 'commander finds, gunner engages' split is the core of the modern tank's observation design.",
+      "related": ["gunner_sight", "driver_vision", "commander_proxy"],
+      "sourceRefs": ["S1", "S3", "S4"]
+    },
+    {
+      "id": "gunner_sight",
+      "systemId": "S6_VISION",
+      "nodeName": "gunner_sight",
+      "nameEn": "Gunner Main Sight",
+      "nameZh": "炮长主瞄准镜",
+      "summaryEn": "The gunner's independent aiming channel.",
+      "summaryZh": "炮长独立的观察与瞄准通道。",
+      "materialSlot": "optic",
+      "factsZh": [
+        "炮长独立的观察与瞄准通道",
+        "集成激光测距与热成像通道",
+        "与火控计算机联动驱动火炮"
+      ],
+      "factsEn": [
+        "The gunner's own aiming channel",
+        "Integrates laser ranging and thermal imaging",
+        "Linked to the fire control computer"
+      ],
+      "descriptionZh": "炮长主瞄准镜是炮长观察与瞄准的主要设备，通常集成白光/热成像通道与激光测距仪，并与火控计算机联动：炮长捕获目标后，火控系统自动装订射击诸元并驱动火炮指向。由于拥有独立瞄准线，炮长的观察不依赖车长的周视镜——车长发现目标后可以把目标指示给炮长，两人像“猎手与射手”一样分工协作，两条任务线并行不悖。",
+      "descriptionEn": "The gunner's primary sight is the gunner's main window for observing and aiming, typically combining day/thermal channels with a laser rangefinder and feeding the fire control computer: once the gunner lays on the target, the system computes the firing solution and drives the gun. Because this sight has its own line of sight, the gunner's view does not depend on the commander's panoramic sight — the commander hands over targets and the gunner engages, a 'hunter and shooter' partnership running two tasks in parallel.",
+      "related": ["commander_sight", "main_gun", "gunner_proxy"],
+      "sourceRefs": ["S1", "S3", "S4"]
+    },
+    {
+      "id": "driver_vision",
+      "systemId": "S6_VISION",
+      "nodeName": "driver_vision",
+      "nameEn": "Driver Vision (SPECTUS)",
+      "nameZh": "驾驶员观察（SPECTUS）",
+      "summaryEn": "Day and night vision for the driver.",
+      "summaryZh": "驾驶员的昼夜观察能力。",
+      "materialSlot": "optic",
+      "factsZh": [
+        "SPECTUS 昼夜观察系统（A7V 公开配置）",
+        "潜望块与热成像通道结合",
+        "服务地形判读而非目标搜索"
+      ],
+      "factsEn": [
+        "SPECTUS day/night system (A7V public configuration)",
+        "Periscope blocks combined with thermal imaging",
+        "Built for reading terrain, not hunting targets"
+      ],
+      "descriptionZh": "驾驶员位于车体前部右侧，通过舱口处的观察设备感知车外。A7V 为驾驶员配备了 SPECTUS 昼夜观察系统，在夜间与恶劣天候下也能看清地形。驾驶员与炮塔乘员的观察设备分工完全不同：前者关注履带之下的世界——坡度、沟壑与障碍；后者关注炮口之前的世界——目标与环境。观察方向的分离，正是驾驶位与战斗舱物理分离的原因。",
+      "descriptionEn": "The driver sits at the front right of the hull and reads the outside world through the vision equipment around the hatch. The A7V equips the driver with the SPECTUS day/night vision system, keeping terrain visible at night and in poor weather. The driver's optics are built for a different task than the turret crew's: slopes, ditches and obstacles under the tracks, not targets ahead of the gun. That split in viewing direction is exactly why the driver's station is physically separated from the fighting compartment.",
+      "related": ["commander_sight", "driver_proxy"],
+      "sourceRefs": ["S1", "S2", "S3"]
+    },
+    {
+      "id": "commander_proxy",
+      "systemId": "S8_CREW",
+      "nodeName": "commander_proxy",
+      "nameEn": "Commander",
+      "nameZh": "车长",
+      "summaryEn": "Decides and coordinates.",
+      "summaryZh": "决定与协调。",
+      "isConceptual": true,
+      "materialSlot": "crew",
+      "factsZh": [
+        "指挥全车与车组行动",
+        "依托周视观瞄独立搜索",
+        "负责目标分配与最终决策"
+      ],
+      "factsEn": [
+        "Commands the vehicle and the crew",
+        "Searches independently through the panoramic sight",
+        "Assigns targets and makes the calls"
+      ],
+      "descriptionZh": "车长是整车的“指挥席”：负责观察战场、做出决策、协调车组行动，并把目标分配给炮长。依靠可以独立旋转的周视观瞄，车长能在炮塔指向不变的情况下持续搜索四周。四人车组中，车长是唯一被设计为“始终看全局”的位置——这辆机器的感官、火力与机动，最终都汇入他的决策。理解车长的角色，就理解了为什么现代坦克的观瞄体系如此强调“独立”与“全景”。",
+      "descriptionEn": "The commander is the tank's command seat: he reads the battle, makes decisions, coordinates the crew and hands targets to the gunner. With an independently rotating panoramic sight, he keeps searching while the turret looks elsewhere. Among the four crew members, the commander is the only one designed to always watch the whole situation — the machine's senses, firepower and mobility all flow into his decisions. Understanding his role explains why the whole sight architecture stresses 'independent' and 'panoramic'.",
+      "related": ["gunner_proxy", "commander_sight"],
+      "sourceRefs": ["S1", "S3"]
+    },
+    {
+      "id": "gunner_proxy",
+      "systemId": "S8_CREW",
+      "nodeName": "gunner_proxy",
+      "nameEn": "Gunner",
+      "nameZh": "炮长",
+      "summaryEn": "Operates main sights and weapon system.",
+      "summaryZh": "操作主要观瞄与武器系统。",
+      "isConceptual": true,
+      "materialSlot": "crew",
+      "factsZh": [
+        "操作主炮与并列机枪",
+        "通过主瞄准镜跟踪目标",
+        "与火控系统协作完成射击"
+      ],
+      "factsEn": [
+        "Fights the main gun and coaxial machine gun",
+        "Tracks targets through the primary sight",
+        "Works with the fire control computer to engage"
+      ],
+      "descriptionZh": "炮长坐在炮长席位上，通过主瞄准镜搜索和跟踪车长指示的目标，操作火控系统完成测距、装订诸元并击发。装填手把弹药送入炮膛后，真正的瞄准与射击由炮长完成。车长与炮长的“猎-歼”分工让发现目标与打击目标两条任务线并行：一个持续搜索下一个目标，一个专注当前目标。这种协作方式是现代坦克火力的效率来源。",
+      "descriptionEn": "From his station, the gunner searches for and tracks the targets the commander hands over, works the fire control system to range, compute and lay the gun, and fires. After the loader rammed the round, the gunner is the one who puts it on target. The commander-gunner 'hunter-killer' split lets finding and hitting run in parallel — one keeps searching for the next target while the other finishes the current one. That partnership is where modern tank firepower efficiency comes from.",
+      "related": ["commander_proxy", "loader_proxy", "gunner_sight"],
+      "sourceRefs": ["S1", "S3"]
+    },
+    {
+      "id": "loader_proxy",
+      "systemId": "S8_CREW",
+      "nodeName": "loader_proxy",
+      "nameEn": "Loader",
+      "nameZh": "装填手",
+      "summaryEn": "Loads the main gun and supports the pair.",
+      "summaryZh": "负责主炮装填并支援车组。",
+      "isConceptual": true,
+      "materialSlot": "crew",
+      "factsZh": [
+        "人工装填 120 mm 主炮弹药",
+        "按目标类型选择弹种",
+        "兼任弹药管理与车内支援"
+      ],
+      "factsEn": [
+        "Loads the 120 mm gun by hand",
+        "Selects the round type for each target",
+        "Also manages ammunition and in-tank support"
+      ],
+      "descriptionZh": "Leopard 2 保留人工装填：装填手从弹药仓取出 120 mm 炮弹，按炮长要求选择弹种并送入炮膛。人工装填换来的是结构简单、可靠性高，也让装填手兼任弹药管理与车内支援作业。四人车组中，他让“连续射击”成为可能——火控可以瞄准，但没有弹药进膛，一切无从谈起。这也是 Leopard 2 与采用自动装弹机设计的坦克在结构哲学上的核心区别。",
+      "descriptionEn": "The Leopard 2 keeps human loading: the loader pulls a 120 mm round from the ammunition racks, selects the type the gunner calls for, and rams it home. Human loading buys a simpler, more reliable mechanism — and the loader doubles as ammunition manager and in-tank support. In the four-person crew he is what makes sustained fire possible: the fire control can aim all it likes, but nothing happens until a round is in the chamber. This is also the core structural difference between the Leopard 2 and tanks built around autoloaders.",
+      "related": ["gunner_proxy", "main_gun"],
+      "sourceRefs": ["S1", "S3"]
+    },
+    {
+      "id": "driver_proxy",
+      "systemId": "S8_CREW",
+      "nodeName": "driver_proxy",
+      "nameEn": "Driver",
+      "nameZh": "驾驶员",
+      "summaryEn": "Controls the vehicle's movement.",
+      "summaryZh": "控制车辆机动。",
+      "isConceptual": true,
+      "materialSlot": "crew",
+      "factsZh": [
+        "驾驶并操控车辆机动",
+        "监控动力、油量与行驶状态",
+        "与炮塔乘员任务方向不同"
+      ],
+      "factsEn": [
+        "Drives and manoeuvres the vehicle",
+        "Monitors engine, fuel and running state",
+        "A task facing the ground, not the gunline"
+      ],
+      "descriptionZh": "驾驶员在车体前部右侧的驾驶位，负责驾驶车辆、选择地形、控制车速与航向，并持续监控动力与油量状态。他与炮塔乘员物理分离——因为驾驶关注的是履带之下的世界，而炮塔乘员关注的是炮口之前的世界。坦克的每一次机动，都是驾驶员的判断与动力包输出的配合；当炮塔在旋转、火炮在跟踪目标时，是驾驶员让这 63.9 吨保持在该在的位置上。",
+      "descriptionEn": "The driver sits at the front right of the hull: he drives the vehicle, picks the terrain, controls speed and heading, and continuously monitors engine and fuel state. His station is physically separated from the turret crew because his world is under the tracks while theirs is ahead of the gun. Every movement the tank makes is the driver's judgement matched against the powerpack's output — and while the turret turns and the gun tracks, it is the driver who keeps 63.9 tonnes exactly where the fight needs it.",
+      "related": ["commander_proxy", "engine_volume"],
+      "sourceRefs": ["S1", "S3"]
+    }
+  ]
+}
